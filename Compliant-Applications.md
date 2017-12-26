@@ -1,4 +1,4 @@
-#Applications Supporting OpenAstronomyLog 2.0#
+#Applications Supporting OpenAstronomyLog 2.1#
 (in alphabetical order)
 
 Name | Supported Extensions | Supported Operating Systems | Supported Languages | License Type | Web Site
